@@ -7,5 +7,5 @@ Christopher Ovando Morales <br>
 Larry Hor <br>
 Sadhvik Chelmatikary
 
-1. Ethical Business Plan Link: https://github.com/Chelmati/Cs230/wiki/NoteSnap-Inc-Ethical-Business-Plan#1a-company-name
+[1. Ethical Business Plan](https://github.com/Chelmati/Cs230/wiki/NoteSnap-Inc-Ethical-Business-Plan)
 
