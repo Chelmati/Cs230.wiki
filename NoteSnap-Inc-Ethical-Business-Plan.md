@@ -19,25 +19,32 @@ How will NoteSnap include AI in its services, how should it be included in the p
 How many tools should be incorporated to not make the app overwhelming with its functionalities?
  
 ## 1.C. Strategy with Ethical Impacts AND Ethical Safeguards
-OKR 1
 
+## OKR 1
 ## 1.C.1.1 :OKR 1 Objective and Key Result 
 
 Objective:
-●      By the end of the first year, NoteSnap will achieve 95% compliance with WCAG 2.1 AA accessibility standards to ensure usability for students with visual, auditory, or motor impairments.
+
+By the end of the first year, NoteSnap will achieve 95% compliance with WCAG 2.1 AA accessibility standards to ensure usability for students with visual, auditory, or motor impairments.
+
 Key Result:
-●      Achieve 90%+ positive user satisfaction among disabled students through quarterly usability studies, reduce accessibility-related complaints to fewer than 5 per 1,000 users, and partner with at least 10 educational institutions to ensure real-world accessibility adoption.
+
+Achieve 90%+ positive user satisfaction among disabled students through quarterly usability studies, reduce accessibility-related complaints to fewer than 5 per 1,000 users, and partner with at least 10 educational institutions to ensure real-world accessibility adoption.
 Stakeholder Impact:
 Disabled students will gain equal access to educational tools, educational institutions will strengthen compliance with accessibility mandates, and regulatory bodies will ensure NoteSnap aligns with legal obligations, minimizing litigation risk.
  
 ## 1.C.1.2 OKR 1 2: Metric(s) with Experimentation.
  
 To measure the success of NoteSnap’s accessibility-focused OKR, we will conduct detailed experiments using three key metrics: Accessibility Compliance Score, Disabled User Satisfaction Rate, and Accessibility Complaint Rate.
+
 The Accessibility Compliance Score will be measured through automated scans and expert audits conducted every month. These assessments will verify adherence to WCAG 2.1 AA standards by testing features like screen reader compatibility, keyboard navigation, and contrast settings. The success threshold is achieving at least 90% compliance across all product features.
+
 Disabled User Satisfaction Rate will be assessed through usability studies conducted quarterly. Fifty disabled students will participate in structured testing, performing essential tasks like scanning notes, navigating the platform with assistive technology, and generating study aids. After each session, participants will complete a survey that includes the following questions:
-●      On a scale of 1-10, how easy was it to use NoteSnap for studying?
-●      Did NoteSnap’s accessibility features meet your needs? (Yes/No)
-●      What challenges, if any, did you encounter while using NoteSnap?
+
+* On a scale of 1-10, how easy was it to use NoteSnap for studying?
+* Did NoteSnap’s accessibility features meet your needs? (Yes/No)
+*  What challenges, if any, did you encounter while using NoteSnap?
+
 The goal is to have at least 85% of respondents rate their experience at 8 or higher.
 The Accessibility Complaint Rate will be measured by tracking the number of accessibility-related support tickets per thousand monthly active users. The experiment involves analyzing complaint trends over six months to identify recurring issues. If the complaint rate exceeds five per thousand users, targeted usability enhancements will be prioritized in the next development cycle. Additionally, A/B testing will be conducted to compare user retention and satisfaction between a baseline interface and an enhanced high-contrast, screen-reader optimized version. These tests will help determine the impact of accessibility improvements on overall engagement.
 
@@ -49,54 +56,75 @@ A real-world example highlighting the consequences of insufficient digital overs
 Another ethical challenge is financial accessibility. While NoteSnap’s free version offers basic functionality, its more advanced AI-powered summarization tools are locked behind a paywall. This pricing model raises equity concerns, as students from lower-income backgrounds might not have access to premium features. Similarly, educational institutions could encounter conflicts: they are legally obligated to provide accessible tools but may struggle with budget constraints to offer premium services to all students.
  
 Below is a table summarizing possible ethical risks for each stakeholder.
+
 Disabled Students
-●      Financial Risk: Low – NoteSnap offers a free version, so basic access is available.
-●      Violation of Rights Risk: High – If NoteSnap fails to ensure accessibility, students could be excluded from essential academic tools.
-●      Conflicting Interest Risk: Moderate – Students might resort to third-party accessibility tools, which can introduce privacy risks and inconsistent learning experiences.
+* ●      Financial Risk: Low – NoteSnap offers a free version, so basic access is available.
+* ●      Violation of Rights Risk: High – If NoteSnap fails to ensure accessibility, students could be excluded from essential academic tools.
+* ●      Conflicting Interest Risk: Moderate – Students might resort to third-party accessibility tools, which can introduce privacy risks and inconsistent learning experiences.
+
 Educational Institutions
-●      Financial Risk: Low – Institutions are not directly responsible for NoteSnap’s subscription costs.
-●      Violation of Rights Risk: Moderate – Mandating the use of NoteSnap without full accessibility may result in rights violations, similar to concerns highlighted in Attorney General v. Facebook, Inc., No. SJC-12946 (2021). [1]
-●      Conflicting Interest Risk: Moderate – Institutions must balance legal compliance for accessibility with budget constraints.
+
+* ●      Financial Risk: Low – Institutions are not directly responsible for NoteSnap’s subscription costs.
+* ●      Violation of Rights Risk: Moderate – Mandating the use of NoteSnap without full accessibility may result in rights violations, similar to concerns highlighted in Attorney General v. Facebook, Inc., No. SJC-12946 (2021). [1]
+* ●      Conflicting Interest Risk: Moderate – Institutions must balance legal compliance for accessibility with budget constraints.
+
 NoteSnap Inc.
-●      Financial Risk: Moderate – Investing in accessibility solutions requires additional expenditure.
-●      Violation of Rights Risk: High – Failing to meet accessibility standards could lead to lawsuits and significant reputational damage.
-●      Conflicting Interest Risk: Low – Although profitability is important, maintaining ethical responsibility is essential to avoid long-term legal risks.
+
+* ●      Financial Risk: Moderate – Investing in accessibility solutions requires additional expenditure.
+* ●      Violation of Rights Risk: High – Failing to meet accessibility standards could lead to lawsuits and significant reputational damage.
+* ●      Conflicting Interest Risk: Low – Although profitability is important, maintaining ethical responsibility is essential to avoid long-term legal risks.
 
 ## 1.C.1.4 OKR 1 Ethical Safeguards.  
 
 To mitigate these ethical concerns, NoteSnap will implement a multi-layered approach focused on accessibility compliance, algorithmic fairness, and financial inclusivity.
+
 Safeguard 1: Accessibility Compliance Audits
+
 NoteSnap will partner with accessibility experts from organizations such as the Web Accessibility Initiative (WAI) to conduct periodic compliance audits. These audits will verify WCAG 2.1 AA adherence and ensure all features, including AI-generated content, meet accessibility standards. We will also involve disabled users in real-world usability testing to validate accessibility beyond theoretical compliance.
 Implementation:
-●      Conduct quarterly audits with external accessibility consultants.
-●      Establish a user feedback loop to track and address accessibility issues.
-●      Require pre-release accessibility validation before any update is deployed.
+
+* ●      Conduct quarterly audits with external accessibility consultants.
+* ●      Establish a user feedback loop to track and address accessibility issues.
+* ●      Require pre-release accessibility validation before any update is deployed.
+
 Measuring Effectiveness:
-●      A compliance score above 95% on all audits.
-●      Decreasing accessibility-related complaints over time.
-●      Increased usability ratings from disabled users.
+
+* ●      A compliance score above 95% on all audits.
+* ●      Decreasing accessibility-related complaints over time.
+* ●      Increased usability ratings from disabled users.
+
 Safeguard 2: AI Bias Detection and Correction
 To prevent algorithmic bias, NoteSnap will develop diverse AI training datasets incorporating various handwriting styles, learning disabilities, and linguistic variations. Ethical AI experts and data scientists will review AI outputs to ensure equitable processing of content.
+
 Implementation:
-●      Require balanced training datasets representing diverse users.
-●      Implement AI audit tools to detect and correct bias.
-●      Establish a Bias Review Board to oversee AI fairness.
+
+* ●      Require balanced training datasets representing diverse users.
+* ●      Implement AI audit tools to detect and correct bias.
+* ●      Establish a Bias Review Board to oversee AI fairness.
+
 Measuring Effectiveness:
-●      Reduced error rates for disabled users when using AI-generated features.
-●      Continuous AI performance tracking with quarterly adjustments.
-●      User feedback showing minimal disparities across demographics.
+
+* ●      Reduced error rates for disabled users when using AI-generated features.
+* ●      Continuous AI performance tracking with quarterly adjustments.
+* ●      User feedback showing minimal disparities across demographics.
+
 Safeguard 3: Financial Accessibility Initiatives
 To address financial barriers, NoteSnap will provide discounted or free premium access for students in low-income institutions, subsidized through educational grants and partnerships with universities.
+
 Implementation:
-●      Work with universities to offer institutional subscriptions.
-●      Apply for federal and private grants supporting accessibility technology.
-●      Establish a scholarship-based access program for students in need.
+
+* ●      Work with universities to offer institutional subscriptions.
+* ●      Apply for federal and private grants supporting accessibility technology.
+* ●      Establish a scholarship-based access program for students in need.
+
 Measuring Effectiveness:
-●      Increased premium adoption among low-income students.
-●      Sustained partnerships with at least 10 universities.
-●      Positive financial impact reports from grant funding.
+
+* ●      Increased premium adoption among low-income students.
+* ●      Sustained partnerships with at least 10 universities.
+* ●      Positive financial impact reports from grant funding.
  
 ##  1.C.2.1 :OKR 2 Objective and Key Result 
+
 Objective: NoteSnap will expand its userbase and gain loyal users for feedback to further improve the software.
 Key Result 1: By the end of year 1, NoteSnap will have 5,000 active users.
 OR
