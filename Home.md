@@ -8,4 +8,6 @@ Larry Hor <br>
 Sadhvik Chelmatikary
 
 [1. Ethical Business Plan](https://github.com/Chelmati/Cs230/wiki/NoteSnap-Inc-Ethical-Business-Plan)
+[2. Culture Policy](https://github.com/Chelmati/Cs230/wiki/NoteSnap-Culture-Policy)
+
 
