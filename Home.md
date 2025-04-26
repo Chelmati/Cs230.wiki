@@ -14,3 +14,4 @@ Sadhvik Chelmatikary
 
 [3. Ethics Policy](https://github.com/Chelmati/Cs230/wiki/NoteSnap-Ethics-Policy)
 
+[5. References](https://github.com/Chelmati/Cs230/wiki/References)
