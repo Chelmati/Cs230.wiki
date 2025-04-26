@@ -14,6 +14,6 @@ Table of Contents
 [2. Culture Policy](https://github.com/Chelmati/Cs230/wiki/02.-NoteSnap-Culture-Policy)
 
 
-[3. Ethics Policy](https://github.com/Chelmati/Cs230/wiki/04.-References)
+[3. Ethics Policy](https://github.com/Chelmati/Cs230/wiki/03.-NoteSnap-Ethics-Policy)
 
 [4. References](https://github.com/Chelmati/Cs230/wiki/04.-References)
