@@ -1,4 +1,4 @@
-# NoteSnap
+# NoteSnap Inc.
 
 ## Group No 6
 Members:
@@ -6,6 +6,8 @@ Rolando Munos <br>
 Christopher Ovando Morales <br>
 Larry Hor <br>
 Sadhvik Chelmatikary
+
+Table of Contents
 
 [1. Ethical Business Plan](https://github.com/Chelmati/Cs230/wiki/01.-NoteSnap-Inc-Ethical-Business-Plan)
 
