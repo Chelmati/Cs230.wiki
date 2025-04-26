@@ -12,3 +12,5 @@ Sadhvik Chelmatikary
 [2. Culture Policy](https://github.com/Chelmati/Cs230/wiki/NoteSnap-Culture-Policy)
 
 
+[3. Ethics Policy](https://github.com/Chelmati/Cs230/wiki/NoteSnap-Ethics-Policy)
+
